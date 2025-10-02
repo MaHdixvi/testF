@@ -1,0 +1,163 @@
+/* ...existing code... */
+form {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #fafbfc;
+  max-width: 400px;
+  box-shadow: 0 2px 8px #0001;
+  animation: fadeInForm 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeInForm {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+form div {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+button[type="submit"] {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:disabled {
+  background: #90caf9;
+  cursor: not-allowed;
+}
+
+button[type="button"] {
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+div[style*="color:red"] {
+  font-size: 0.92rem;
+  margin-top: 0.3rem;
+  animation: shakeError 0.4s;
+}
+
+@keyframes shakeError {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(4px); }
+  30%, 50%, 70% { transform: translateX(-8px); }
+  40%, 60% { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
+
+div[style*="color:green"] {
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1.05rem;
+  text-align: center;
+  color: #388e3c !important;
+  animation: fadeSuccess 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeSuccess {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+h2 {
+  color: #1976d2;
+  margin-bottom: 0.5rem;
+}
+
+a[routerLink] {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+a[routerLink]:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+.test2-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #f5f7fa;
+  box-shadow: 0 2px 8px #0001;
+  text-align: center;
+}
+
+.test2-container h2 {
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+.state-box {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 1px 4px #0001;
+  animation: fadeInForm 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.state-box.empty {
+  color: #d32f2f;
+  background: #fff0f0;
+  border-color: #d32f2f;
+}
+
+.state-box p {
+  margin: 0.5rem 0;
+  font-size: 1.05rem;
+}
+/* ...existing code... */

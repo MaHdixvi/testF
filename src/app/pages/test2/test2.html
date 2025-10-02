@@ -1,0 +1,11 @@
+<div class="test2-container">
+  <h2>Test2 Page</h2>
+  <p>test works!</p>
+  <div *ngIf="stateData && (stateData.userId || stateData.name)" class="state-box">
+    <p><strong>User ID:</strong> {{ stateData.userId ?? stateData['userId'] }}</p>
+    <p><strong>Name:</strong> {{ stateData.name ?? stateData['name'] }}</p>
+  </div>
+  <div *ngIf="!stateData?.userId && !stateData?.name" class="state-box empty">
+    <p>داده‌ای دریافت نشد.</p>
+  </div>
+</div>
